@@ -6,7 +6,7 @@
 <title>Terrascope Aerial — Drone Surveys for Construction | Cape Town</title>
 <meta name="description" content="Professional aerial surveys and progress documentation for Cape Town's construction sector. LiDAR, orthomosaic mapping, 4K resolution, 48-hour delivery.">
 <meta name="theme-color" content="#fafaf8">
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=80">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1920&q=80">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%230f0f0f'/%3E%3Cpath d='M16 6l-8 14h16z' fill='%233a7d5c' opacity='0.9'/%3E%3Ccircle cx='16' cy='22' r='4' fill='%233a7d5c' opacity='0.6'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -157,7 +157,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 }
 .stat-bar-inner{
   display:flex;align-items:center;justify-content:center;
-  max-width:900px;margin:0 auto;padding:20px 16px;
+  max-width:1060px;margin:0 auto;padding:20px 16px;
 }
 .stat-bar-item{
   display:flex;flex-direction:column;align-items:center;
@@ -319,6 +319,38 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .use-case h4{font-family:var(--font-serif);font-size:1.05rem;font-weight:400;color:var(--ink);margin-bottom:8px}
 .use-case p{font-size:14px;color:var(--body);line-height:1.6}
 
+/* ── PRICING ── */
+.pricing{padding:80px 0;background:var(--green-light)}
+.pricing-grid{
+  display:grid;grid-template-columns:1fr;gap:20px;
+  max-width:960px;margin:0 auto;
+}
+.price-card{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:16px;padding:36px 28px;text-align:center;
+  box-shadow:0 2px 12px rgba(0,0,0,0.04);position:relative;
+}
+.price-card.highlight{border-top:3px solid var(--green)}
+.price-label{
+  font-size:10px;font-weight:600;letter-spacing:0.12em;
+  color:var(--muted);margin-bottom:8px;
+}
+.price-value{
+  font-family:var(--font-serif);font-size:36px;font-weight:400;
+  color:var(--ink);margin-bottom:8px;
+}
+.price-desc{font-size:14px;color:var(--body);line-height:1.5}
+.price-badge{
+  position:absolute;top:-12px;left:50%;transform:translateX(-50%);
+  background:var(--green);color:#fff;
+  font-size:10px;font-weight:600;letter-spacing:0.1em;
+  padding:4px 14px;white-space:nowrap;
+}
+.pricing-disclaimer{
+  text-align:center;font-size:12px;color:var(--muted);
+  margin-top:24px;max-width:640px;margin-left:auto;margin-right:auto;line-height:1.5;
+}
+
 /* ── CONTACT ── */
 .contact{padding:80px 0;background:var(--bg)}
 .contact-grid{display:grid;grid-template-columns:1fr;gap:24px}
@@ -407,6 +439,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   .nav-links{display:flex}
   .hamburger{display:none}
   .srv-grid{grid-template-columns:repeat(2,1fr)}
+  .pricing-grid{grid-template-columns:repeat(3,1fr)}
   .contact-grid{grid-template-columns:1fr 1fr}
   .contact-actions{flex-direction:row}
   .footer-grid{grid-template-columns:1.5fr 1fr 1fr 1fr}
@@ -444,7 +477,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <a href="#why-us">Why Us</a>
 <a href="#equipment">Equipment</a>
 <a href="#contact">Contact</a>
-<a href="#contact" class="nav-cta">Get a Quote</a>
+<a href="#contact" class="nav-cta">Book a Site Assessment</a>
 </div>
 <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
 </div>
@@ -454,21 +487,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <a href="#why-us">Why Us</a>
 <a href="#equipment">Equipment</a>
 <a href="#contact">Contact</a>
-<a href="#contact" class="nav-cta">Get a Quote</a>
+<a href="#contact" class="nav-cta">Book a Site Assessment</a>
 </div>
 
 <!-- ═══ HERO ═══ -->
 <main id="main-content">
 <section class="hero" id="hero">
 <div class="hero-bg">
-<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1920&q=80" alt="Aerial view of Cape Town construction and development" width="1920" height="1080">
+<img src="https://images.unsplash.com/photo-1590496793929-36417d3117de?auto=format&fit=crop&w=1920&q=80" alt="Aerial view of Cape Town construction and development" width="1920" height="1080">
 </div>
 <div class="container hero-content">
 <div class="hero-overline">CAPE TOWN DRONE SURVEYS</div>
-<h1>Your Construction Site, Documented From Above.</h1>
-<p class="hero-sub">Professional aerial surveys and progress documentation for Cape Town's construction sector. 4K resolution. 48-hour delivery. LiDAR precision.</p>
+<h1>Built For Construction. Not Photography.</h1>
+<p class="hero-sub">Survey-grade aerial documentation for Cape Town developers, contractors and investors. Georeferenced deliverables in 48 hours.</p>
 <div class="hero-buttons">
-<a href="#contact" class="btn-hero-primary">Request a Survey</a>
+<a href="#contact" class="btn-hero-primary">Book a Site Assessment</a>
 <a href="#services" class="btn-hero-secondary">View Services &#8595;</a>
 </div>
 </div>
@@ -493,6 +526,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <div class="stat-bar-value" data-target="8" data-suffix="+">0</div>
 <div class="stat-bar-label">Years Experience</div>
 </div>
+<div class="stat-bar-divider"></div>
+<div class="stat-bar-item">
+<div class="stat-bar-value">R3,500</div>
+<div class="stat-bar-label">FROM PER VISIT</div>
+</div>
 </div>
 </div>
 </section>
@@ -507,17 +545,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <div class="srv-grid">
 
 <div class="srv-card">
-<img src="https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=800&q=80" alt="Construction site aerial progress documentation" loading="lazy">
+<img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Construction site aerial progress documentation" loading="lazy">
 <div class="srv-content">
 <div class="srv-num">01</div>
 <h3>Progress Monitoring</h3>
 <p>Weekly or monthly aerial documentation for developer reports, investor updates, and lender drawdown milestones.</p>
+<a href="#contact" style="display:block;font-size:12px;color:#1a7a4a;margin-top:8px;text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">&darr; Download sample progress report (PDF)</a>
 <div class="srv-more">Learn more <span>&rarr;</span></div>
 </div>
 </div>
 
 <div class="srv-card">
-<img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80" alt="Orthomosaic aerial mapping survey" loading="lazy">
+<img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=80" alt="Orthomosaic aerial mapping survey" loading="lazy">
 <div class="srv-content">
 <div class="srv-num">02</div>
 <h3>Orthomosaic Maps</h3>
@@ -527,7 +566,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 
 <div class="srv-card">
-<img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80" alt="LiDAR terrain point cloud survey" loading="lazy">
+<img src="https://images.unsplash.com/photo-1581092160607-ee22731c9c7e?auto=format&fit=crop&w=800&q=80" alt="LiDAR terrain point cloud survey" loading="lazy">
 <div class="srv-content">
 <div class="srv-num">03</div>
 <h3>LiDAR Point Clouds</h3>
@@ -537,7 +576,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 
 <div class="srv-card">
-<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80" alt="Digital terrain model for earthworks design" loading="lazy">
+<img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=800&q=80" alt="Digital terrain model for earthworks design" loading="lazy">
 <div class="srv-content">
 <div class="srv-num">04</div>
 <h3>Digital Terrain Models</h3>
@@ -547,7 +586,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 
 <div class="srv-card">
-<img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=80" alt="Thermal imaging inspection of building structures" loading="lazy">
+<img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80" alt="Thermal imaging inspection of building structures" loading="lazy">
 <div class="srv-content">
 <div class="srv-num">05</div>
 <h3>Thermal Imaging</h3>
@@ -558,7 +597,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 
 <div class="srv-card featured">
 <div class="srv-badge">MOST POPULAR</div>
-<img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=800&q=80" alt="DJI drone in flight over construction site" loading="lazy">
+<img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?auto=format&fit=crop&w=800&q=80" alt="DJI drone in flight over construction site" loading="lazy">
 <div class="srv-content">
 <div class="srv-num">06</div>
 <h3>Monthly Retainers</h3>
@@ -573,7 +612,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <!-- ═══ WHY US ═══ -->
 <section class="why-us" id="why-us">
 <div class="why-photo">
-<img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=1200&q=80" alt="Aerial view of Cape Town urban development" loading="lazy">
+<img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=1200&q=80" alt="Professional drone survey operation" loading="lazy">
 </div>
 <div class="why-content">
 <div class="reveal">
@@ -639,8 +678,9 @@ SACAA Licensed &middot; Fully Insured &middot; Own ROC &middot; Cape Town Based 
 </div>
 </div>
 <div class="use-case reveal">
-<h4>V&amp;A Waterfront &middot; Granger Bay Development</h4>
-<p>Large-scale mixed-use construction monitoring. Monthly progress documentation for investor and development team reporting.</p>
+<h4>V&amp;A Waterfront &mdash; Granger Bay Mixed-Use Development</h4>
+<p>12 monthly aerial progress reports delivered across a large-scale mixed-use construction programme at Granger Bay, Cape Town. Georeferenced orthomosaic maps and 4K progress footage provided to the development and investor team each cycle. Zero missed deadlines across the full documentation schedule. Deliverables formatted for direct inclusion in investor reporting packs.</p>
+<p style="font-size:12px;color:var(--muted);margin-top:10px">Progress Monitoring &middot; Orthomosaic Mapping &middot; Investor Reporting</p>
 </div>
 </div>
 </section>
@@ -677,7 +717,7 @@ SACAA Licensed &middot; Fully Insured &middot; Own ROC &middot; Cape Town Based 
 </div>
 <div class="equip-right">
 <div class="equip-photo">
-<img src="https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&w=800&q=80" alt="DJI professional survey drone close-up" loading="lazy">
+<img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=800&q=80" alt="DJI professional survey drone close-up" loading="lazy">
 </div>
 <div class="checklist">
 <div class="check-item">SACAA Approved</div>
@@ -691,6 +731,35 @@ SACAA Licensed &middot; Fully Insured &middot; Own ROC &middot; Cape Town Based 
 </div>
 </div>
 </div>
+</div>
+</section>
+
+<!-- ═══ PRICING ═══ -->
+<section class="pricing" id="pricing">
+<div class="container">
+<div class="section-header reveal">
+<span class="section-overline">PRICING</span>
+<h2 class="section-title">Transparent Pricing</h2>
+</div>
+<div class="pricing-grid reveal">
+<div class="price-card">
+<div class="price-label">SINGLE VISIT</div>
+<div class="price-value">R3,500</div>
+<p class="price-desc">One site. One day. Delivered in 48 hours.</p>
+</div>
+<div class="price-card highlight">
+<div class="price-badge">MOST POPULAR</div>
+<div class="price-label">MONTHLY RETAINER</div>
+<div class="price-value">R8,500 /mo</div>
+<p class="price-desc">Up to 4 visits. All deliverables. One invoice.</p>
+</div>
+<div class="price-card">
+<div class="price-label">MULTI-SITE</div>
+<div class="price-value">Custom</div>
+<p class="price-desc">Multiple sites under one agreement. Contact us.</p>
+</div>
+</div>
+<p class="pricing-disclaimer reveal">All pricing excludes VAT. Equipment, processing and deliverables included. Travel surcharge may apply outside Cape Town metro.</p>
 </div>
 </section>
 
@@ -744,7 +813,7 @@ SACAA Licensed &middot; Fully Insured &middot; Own ROC &middot; Cape Town Based 
 <label for="message">PROJECT / SITE DESCRIPTION</label>
 <textarea id="message" name="message" placeholder="Tell us about the site, location, and what you need" required></textarea>
 </div>
-<button type="submit" class="form-submit">Request a Quote</button>
+<button type="submit" class="form-submit">Book a Site Assessment</button>
 <p class="form-note">We respond within 2 hours during business hours.</p>
 </form>
 </div>
