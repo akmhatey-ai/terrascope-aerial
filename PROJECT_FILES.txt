@@ -1,0 +1,25 @@
+# Terrascope project — file list (excluding node_modules)
+
+## Root
+index.html
+logo.png
+package.json
+package-lock.json
+remotion.config.ts
+tsconfig.json
+terrascope_digital_card.html
+terrascope_client_report.docx
+terrascope_prospects.docx
+REMOTION_VIDEO.md
+PROJECT_FILES.txt
+
+## Remotion (src/remotion)
+src/remotion/index.ts
+src/remotion/Root.tsx
+src/remotion/config.ts
+src/remotion/TerrascopeLaunch.tsx
+src/remotion/README.md
+src/remotion/scenes/HookScene.tsx
+src/remotion/scenes/FeaturesScene.tsx
+src/remotion/scenes/BenefitsScene.tsx
+src/remotion/scenes/CTAScene.tsx

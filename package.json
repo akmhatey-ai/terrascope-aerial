@@ -1,0 +1,24 @@
+{
+  "name": "terrascope-aerial",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio src/remotion/index.ts",
+    "build": "remotion bundle src/remotion/index.ts --out-dir build",
+    "render": "remotion render src/remotion/index.ts TerrascopeLaunch out/terrascope-launch.mp4",
+    "render:proxy": "remotion render src/remotion/index.ts TerrascopeLaunch out/terrascope-launch.mp4 --concurrency 50%"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.293",
+    "@remotion/cli": "4.0.293",
+    "@remotion/renderer": "4.0.293",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "remotion": "4.0.293"
+  },
+  "devDependencies": {
+    "@types/react": "18.2.0",
+    "@types/react-dom": "18.2.0",
+    "typescript": "5.2.2"
+  }
+}
