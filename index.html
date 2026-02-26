@@ -223,6 +223,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   padding:5px 12px;
 }
 .srv-card.featured{border-top:3px solid var(--green-badge)}
+.srv-download-link{display:block;font-size:12px;color:#1a7a4a;margin-top:8px;text-decoration:none;cursor:pointer;font-weight:400}
+.srv-download-link:hover{text-decoration:underline}
 
 /* ── WHY US ── */
 .why-us{display:grid;grid-template-columns:1fr;min-height:auto}
@@ -331,26 +333,43 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
   border-radius:16px;padding:36px 28px;text-align:center;
   box-shadow:0 2px 12px rgba(0,0,0,0.04);position:relative;
 }
-.price-card.highlight{border-top:3px solid var(--green)}
+.price-card.highlight{border-top:4px solid #2e664a}
 .price-label{
   font-size:10px;font-weight:600;letter-spacing:0.12em;
   color:var(--muted);margin-bottom:8px;
 }
 .price-value{
-  font-family:var(--font-serif);font-size:36px;font-weight:400;
-  color:var(--ink);margin-bottom:8px;
+  font-family:var(--font-serif);font-size:42px;font-weight:400;
+  color:var(--ink);margin-bottom:4px;
 }
-.price-desc{font-size:14px;color:var(--body);line-height:1.5}
+.price-sub{font-size:14px;color:var(--muted);margin-bottom:12px}
+.price-desc{font-size:14px;color:var(--body);line-height:1.5;margin-bottom:14px}
+.price-list{font-size:14px;color:var(--body);line-height:1.8;margin-bottom:20px;text-align:left;padding-left:18px;list-style:disc}
+.price-card .btn-price-outline{
+  display:block;width:100%;text-align:center;padding:14px;
+  font-size:14px;font-weight:500;letter-spacing:0.03em;
+  border:2px solid var(--green);color:var(--green);background:transparent;
+  cursor:pointer;transition:all 0.25s;text-decoration:none;
+}
+.price-card .btn-price-outline:hover{background:var(--green);color:#fff}
+.price-card .btn-price-solid{
+  display:block;width:100%;text-align:center;padding:14px;
+  font-size:14px;font-weight:500;letter-spacing:0.03em;
+  border:2px solid #2e664a;color:#fff;background:#2e664a;
+  cursor:pointer;transition:all 0.25s;text-decoration:none;
+}
+.price-card .btn-price-solid:hover{background:#245a3d;border-color:#245a3d;color:#fff}
 .price-badge{
   position:absolute;top:-12px;left:50%;transform:translateX(-50%);
-  background:var(--green);color:#fff;
+  background:#2e664a;color:#fff;
   font-size:10px;font-weight:600;letter-spacing:0.1em;
-  padding:4px 14px;white-space:nowrap;
+  padding:6px 14px;white-space:nowrap;border-radius:20px;
 }
 .pricing-disclaimer{
   text-align:center;font-size:12px;color:var(--muted);
   margin-top:24px;max-width:640px;margin-left:auto;margin-right:auto;line-height:1.5;
 }
+.pricing .section-subtitle{margin-bottom:32px}
 
 /* ── CONTACT ── */
 .contact{padding:80px 0;background:var(--bg)}
@@ -532,7 +551,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 <div class="stat-bar-divider"></div>
 <div class="stat-bar-item">
-<div class="stat-bar-value">R3,500</div>
+<div class="stat-bar-value">R9,500</div>
 <div class="stat-bar-label">FROM PER VISIT</div>
 </div>
 </div>
@@ -554,7 +573,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <div class="srv-num">01</div>
 <h3>Progress Monitoring</h3>
 <p>Weekly or monthly aerial documentation for developer reports, investor updates, and lender drawdown milestones.</p>
-<a href="#contact" style="display:block;font-size:12px;color:#1a7a4a;margin-top:8px;text-decoration:none" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">&darr; Download sample progress report (PDF)</a>
+<a href="#contact" class="srv-download-link">&darr; Download sample progress report</a>
 <div class="srv-more">Learn more <span>&rarr;</span></div>
 </div>
 </div>
@@ -570,7 +589,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 
 <div class="srv-card">
-<img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=800&q=80" alt="LiDAR terrain point cloud survey" loading="lazy">
+<img src="https://images.unsplash.com/photo-1581092160607-ee22731c9c7e?auto=format&fit=crop&w=800&q=80" alt="LiDAR terrain point cloud survey" loading="lazy">
 <div class="srv-content">
 <div class="srv-num">03</div>
 <h3>LiDAR Point Clouds</h3>
@@ -580,7 +599,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 </div>
 
 <div class="srv-card">
-<img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=800&q=80" alt="Digital terrain model for earthworks design" loading="lazy">
+<img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=800&q=80" alt="Digital terrain model for earthworks design" loading="lazy">
 <div class="srv-content">
 <div class="srv-num">04</div>
 <h3>Digital Terrain Models</h3>
@@ -621,7 +640,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 <div class="why-content">
 <div class="reveal">
 <span class="section-overline">WHY TERRASCOPE</span>
-<h2 class="section-title" style="margin-bottom:32px">Built For Construction. Not Photography.</h2>
+<h2 class="section-title" style="margin-bottom:32px">The Only Drone Survey Company in Cape Town Built Exclusively for Developer and Investor Reporting.</h2>
 </div>
 <div class="reveal">
 <div class="why-stat-row">
@@ -744,26 +763,54 @@ SACAA Licensed &middot; Fully Insured &middot; Own ROC &middot; Cape Town Based 
 <div class="section-header reveal">
 <span class="section-overline">PRICING</span>
 <h2 class="section-title">Transparent Pricing</h2>
+<p class="section-subtitle">All pricing excludes VAT. Equipment, processing and deliverables included.</p>
 </div>
 <div class="pricing-grid reveal">
 <div class="price-card">
 <div class="price-label">SINGLE VISIT</div>
-<div class="price-value">R3,500</div>
-<p class="price-desc">One site. One day. Delivered in 48 hours.</p>
+<div class="price-value">R9,500</div>
+<p class="price-sub">per visit</p>
+<p class="price-desc">One site. Half-day on site. Georeferenced deliverables within 48 hours.</p>
+<ul class="price-list">
+<li>4K aerial footage</li>
+<li>Orthomosaic map</li>
+<li>48-hour delivery</li>
+<li>SACAA licensed operator</li>
+</ul>
+<a href="#contact" class="btn-price-outline">Book a Site Assessment</a>
 </div>
 <div class="price-card highlight">
 <div class="price-badge">MOST POPULAR</div>
-<div class="price-label">MONTHLY RETAINER</div>
-<div class="price-value">R8,500 /mo</div>
-<p class="price-desc">Up to 4 visits. All deliverables. One invoice.</p>
+<div class="price-label">MONTHLY PROGRESS PACK</div>
+<div class="price-value">R16,500</div>
+<p class="price-sub">per month</p>
+<p class="price-desc">Two visits per month. Formatted investor report included. One invoice.</p>
+<ul class="price-list">
+<li>2 site visits per month</li>
+<li>Georeferenced orthomosaic maps</li>
+<li>Formatted investor progress report</li>
+<li>48-hour turnaround per visit</li>
+<li>Priority scheduling</li>
+</ul>
+<a href="#contact" class="btn-price-solid">Book a Site Assessment</a>
 </div>
 <div class="price-card">
-<div class="price-label">MULTI-SITE</div>
-<div class="price-value">Custom</div>
-<p class="price-desc">Multiple sites under one agreement. Contact us.</p>
+<div class="price-label">INVESTOR RETAINER</div>
+<div class="price-value">R28,500</div>
+<p class="price-sub">per month</p>
+<p class="price-desc">Four visits per month. Full documentation suite. Built for active investor reporting.</p>
+<ul class="price-list">
+<li>4 site visits per month</li>
+<li>Full LiDAR + orthomosaic deliverables</li>
+<li>Branded investor progress reports</li>
+<li>Priority turnaround</li>
+<li>Dedicated account management</li>
+<li>Multi-site available</li>
+</ul>
+<a href="#contact" class="btn-price-outline">Book a Site Assessment</a>
 </div>
 </div>
-<p class="pricing-disclaimer reveal">All pricing excludes VAT. Equipment, processing and deliverables included. Travel surcharge may apply outside Cape Town metro.</p>
+<p class="pricing-disclaimer reveal">All pricing excludes VAT. Equipment, processing and deliverables included. Travel surcharge may apply outside Cape Town metro. Multi-site agreements available on request.</p>
 </div>
 </section>
 
